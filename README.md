@@ -1,17 +1,31 @@
- ### Hi there, I'm Mirahror Mirzaakbarov 👋
+Hi, I'm Mirahror Mirzaakbarov 👋
 
-**Computer Science & Cybersecurity Student | Python & Backend Enthusiast**
+AI Engineer & Python Backend Developer based in Tashkent, Uzbekistan. I build backend systems, Computer Vision pipelines, and automated Telegram bots for real businesses.
 
-I am a student at **CYBER University** passionate about backend development, API troubleshooting, and cybersecurity fundamentals. I enjoy investigating technical problems, analyzing system behavior, and building clean, structured Python applications.
+Core Expertise & Tech Stack
 
-#### 🛠 Technical Skills & Focus Areas
-- **Languages & Frameworks:** Python, FastAPI, SQL (PostgreSQL, SQLite)
-- **Web & APIs:** REST API, HTTP/HTTPS Protocols, JSON, Postman, Browser DevTools
-- **Tools & OS:** Git, GitHub, Linux CLI
-- **Interests:** Technical Support Engineering, Backend Architecture, Cybersecurity
+Backend & APIs: Python, FastAPI, Pydantic, Aiogram 3, PostgreSQL, SQL, OOP
 
-#### 📌 Featured Project
-- **[akfa-pro](https://github.com):** Interactive CLI & Modular Backend Engine built with Python for digital material estimation and project management.
+AI & Computer Vision: YOLO (v8/v26), PyTorch, OpenCV, NumPy, Pillow, Dataset Engineering
 
-#### 📫 Connect with Me
-- **LinkedIn:** [Mirahror Mirzaakbarov](https://linkedin.com)
+Tools & Deployment: Ubuntu Linux, Git, GitHub, Streamlit Cloud, Hugging Face Hub
+
+Featured Projects
+
+WASP-2 AI (Computer Vision & AI Intern): Built a PyTorch deepfake detector (95.05% accuracy across 6,000 test images), FastAPI inference service, and published the model on Hugging Face.
+
+Akfa Pro Automation Bot: Live 24/7 Telegram bot and FastAPI + PostgreSQL backend with custom YOLO photo recognition, technical sketch generation, and 6-stage order tracking.
+
+AutoLabel QA (RMR): Python and OpenCV utilities for auditing YOLO datasets, catching labeling mistakes, and checking class balance before training.
+
+Connect with Me
+
+LinkedIn: linkedin.com/in/mirahror-mirzaakbarov
+
+Hugging Face: huggingface.co/Mirahror
+
+Ultralytics: Akfa Dataset V1
+
+Telegram: @MR_PRO_08
+
+Email: mirahrormirzaakbarov88@gmail.com
